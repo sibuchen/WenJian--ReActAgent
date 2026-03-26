@@ -1,0 +1,11 @@
+# 项目依赖列表
+# pip install -r requirements.txt
+
+# OpenAI官方提供的Python SDK，用于调用GPT等大语言模型服务
+openai
+# 你也不想你的小秘密被别人看到吧~
+python-dotenv
+# 通过代码自动化地获取Google搜索引擎的搜索结果（内置了requests库）（数据抓取 市场研究）（获取API:https://serpapi.com/）
+google-search-results
+# googlesearch-python
+# serpapi
